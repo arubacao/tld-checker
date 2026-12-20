@@ -20,13 +20,13 @@ namespace Arubacao\TldChecker;
  *
  * @see https://data.iana.org/TLD/tlds-alpha-by-domain.txt
  *
- * # Version 2026121201, Last Updated Sun Dec 13 07:07:01 2026 UTC
+ * # Version 2026121901, Last Updated Sun Dec 20 07:07:02 2026 UTC
  *
- * @version 2026121201
+ * @version 2026121901
  */
 class RootZoneDatabase
 {
-    const VERSION = 2026121201;
+    const VERSION = 2026121901;
 
     const TLDS = [
         'AAA' => null,
